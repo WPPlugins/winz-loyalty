@@ -1,0 +1,9 @@
+/* WINZ settings page (admin.php?page=winz). */
+.winz-wrap .winz-card{background:#fff;border:1px solid #c3c4c7;padding:20px 24px;max-width:760px;margin:16px 0}
+.winz-wrap .winz-card h2{margin-top:0;font-size:17px}
+.winz-wrap .winz-ok{color:#00762f;font-weight:600}
+.winz-wrap .winz-head{display:flex;align-items:center;gap:12px}
+.winz-wrap .winz-mark{display:inline-flex;width:40px;height:40px;border-radius:12px;background:#340059;color:#f2ff26;align-items:center;justify-content:center;font-weight:800}
+.winz-wrap .winz-choice{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+.winz-wrap .winz-muted{color:#50575e}
+.winz-wrap table.winz-log td{padding:4px 10px 4px 0}
